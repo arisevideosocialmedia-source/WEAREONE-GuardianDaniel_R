@@ -154,7 +154,7 @@
     fill(homeGrid, function (data) {
       var war = videos.filter(function (v) { return v.sec === 'war'; });
       var news = videos.filter(function (v) { return v.sec === 'news'; });
-      var shorts = videos.filter(function (v) { return v.sec === 'short'; });
+      var shorts = videos.filter(function (v) { return v.sec === 'short'; }).sort(function (a, b) { return Number(!!b.isShort) - Number(!!a.isShort); });
       homeGrid.innerHTML = war.slice(0, 6).map(cardHTML).join('');
       var n2 = $('#newsHome'); if (n2) n2.innerHTML = news.slice(0, 6).map(cardHTML).join('');
       var s2 = $('#shortsHome'); if (s2) s2.innerHTML = shorts.slice(0, 4).map(cardHTML).join('');
@@ -182,7 +182,7 @@
   var shortGrid = $('#shortGrid');
   if (shortGrid) {
     fill(shortGrid, function () {
-      shortGrid.innerHTML = videos.filter(function (v) { return v.sec === 'short'; }).map(cardHTML).join('');
+      shortGrid.innerHTML = videos.filter(function (v) { return v.sec === 'short'; }).sort(function (a, b) { return Number(!!b.isShort) - Number(!!a.isShort); }).map(cardHTML).join('');
     });
   }
 
