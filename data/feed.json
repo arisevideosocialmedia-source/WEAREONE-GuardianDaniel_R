@@ -7,6 +7,18 @@
  },
  "videos": [
   {
+   "id": "QXajCvrj6_s",
+   "title": "WAR REPORT - DEC 9 2026 - DECENTRALIZED EDUCATION SYSTEM AND THE RELEASE OF TRUE HUMAN HISTORY",
+   "duration": "4:56",
+   "views": 1,
+   "sec": "war",
+   "isShort": false,
+   "op": null,
+   "dateRaw": "Dec 9",
+   "daysAgo": 0,
+   "url": "https://www.youtube.com/watch?v=QXajCvrj6_s"
+  },
+  {
    "id": "X15jab_uoQw",
    "title": "NEWSBLAST - DECEMBER 8 2026",
    "duration": "22:53",
@@ -4388,23 +4400,23 @@
   }
  ],
  "counts": {
-  "war": 81,
+  "war": 82,
   "news": 33,
   "short": 195,
   "other": 56
  },
- "total": 365,
- "lastBuilt": "2026-12-09 14:00 UTC",
+ "total": 366,
+ "lastBuilt": "2026-12-09 15:10 UTC",
  "featured": {
-  "id": "X15jab_uoQw",
-  "title": "NEWSBLAST - DECEMBER 8 2026",
-  "duration": "22:53",
-  "views": 17,
-  "sec": "news",
+  "id": "QXajCvrj6_s",
+  "title": "WAR REPORT - DEC 9 2026 - DECENTRALIZED EDUCATION SYSTEM AND THE RELEASE OF TRUE HUMAN HISTORY",
+  "duration": "4:56",
+  "views": 1,
+  "sec": "war",
   "isShort": false,
   "op": null,
-  "dateRaw": "Dec 8",
-  "daysAgo": 1,
-  "url": "https://www.youtube.com/watch?v=X15jab_uoQw"
+  "dateRaw": "Dec 9",
+  "daysAgo": 0,
+  "url": "https://www.youtube.com/watch?v=QXajCvrj6_s"
  }
 }
