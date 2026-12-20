@@ -49,14 +49,14 @@
   <div class="hero-sig">Guardian Daniel_R</div>
   <div class="hero-tag">WAR REPORTS &nbsp;·&nbsp; <b>WE ARE THE NEWS</b></div>
   <div class="hero-actions">
-    <a class="btn btn-solid" href="/watch/fcxlf3YPMN8">▶ Watch Today's Report</a>
+    <a class="btn btn-solid" id="heroCta" href="/watch/fcxlf3YPMN8">▶ Watch Today's Report</a>
     <a class="btn btn-ghost" href="/archive">Browse Archive</a>
     <a class="btn btn-dark" href="/contribute">Support The Mission</a>
   </div>
   <div class="hero-stats">
-    <div class="hstat"><b>445</b><span>Dispatches In The Archive</span></div>
-    <div class="hstat"><b>88</b><span>War Reports Filed</span></div>
-    <div class="hstat"><b>34</b><span>NewsBlasts Broadcast</span></div>
+    <div class="hstat"><b id="statTotal">445</b><span>Dispatches In The Archive</span></div>
+    <div class="hstat"><b id="statWar">88</b><span>War Reports Filed</span></div>
+    <div class="hstat"><b id="statNews">34</b><span>NewsBlasts Broadcast</span></div>
   </div>
 </section>
 
@@ -87,19 +87,19 @@
   <p class="lead">The most recent deployment from Guardian Daniel_R, embedded direct from the WE ARE ONE channel.</p>
   <div class="featured-grid" style="margin-top:1.4rem">
     <div class="embed-16-9 frame-bronze">
-      <iframe src="https://www.youtube-nocookie.com/embed/fcxlf3YPMN8?rel=0&modestbranding=1&color=white" title="Latest War Report" allowfullscreen loading="lazy"></iframe>
+      <iframe id="featFrame" src="https://www.youtube-nocookie.com/embed/fcxlf3YPMN8?rel=0&modestbranding=1&color=white" title="Latest War Report" allowfullscreen loading="lazy"></iframe>
     </div>
     <div class="video-card">
-      <a class="thumb" href="/watch/fcxlf3YPMN8">
-        <img src="https://i.ytimg.com/vi/fcxlf3YPMN8/maxresdefault.jpg" alt="WAR REPORT DEC 16 2026 THE RECALIBRATION OF FOOD AND BIOSPHERE PROTECTION" loading="eager" fetchpriority="high">
+      <a class="thumb" id="featThumb" href="/watch/fcxlf3YPMN8">
+        <img id="featImg" src="https://i.ytimg.com/vi/fcxlf3YPMN8/maxresdefault.jpg" alt="WAR REPORT DEC 16 2026 THE RECALIBRATION OF FOOD AND BIOSPHERE PROTECTION" loading="eager" fetchpriority="high">
         <span class="play"><i>▶</i></span>
-        <span class="dur">5:50</span>
+        <span class="dur" id="featDur">5:50</span>
       </a>
       <div class="vc-body">
-        <span class="chip chip-war">✸ War Report</span>
-        <h3>WAR REPORT DEC 16 2026 THE RECALIBRATION OF FOOD AND BIOSPHERE PROTECTION</h3>
-        <div class="vc-meta"><span class="views">25 views</span><span>Dec 16</span></div>
-        <a class="btn btn-solid" style="margin-top:.5rem" href="https://www.youtube.com/watch?v=fcxlf3YPMN8" target="_blank" rel="noopener">Open on YouTube ▸</a>
+        <span class="chip chip-war" id="featChip">✸ War Report</span>
+        <h3 id="featTitle">WAR REPORT DEC 16 2026 THE RECALIBRATION OF FOOD AND BIOSPHERE PROTECTION</h3>
+        <div class="vc-meta" id="featMeta"><span class="views">25 views</span><span>Dec 16</span></div>
+        <a class="btn btn-solid" style="margin-top:.5rem" id="featYt" href="https://www.youtube.com/watch?v=fcxlf3YPMN8" target="_blank" rel="noopener">Open on YouTube ▸</a>
       </div>
     </div>
   </div>
